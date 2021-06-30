@@ -1,1 +1,1 @@
-[proggress pekan ke-1](https://drive.google.com/file/d/1dM9YQVM0rWvjRSdV4tzdohdInCj75oBO/view?usp=sharing)
+[proggress peka ke-2](https://drive.google.com/file/d/1mE15mez9Btx8I8MasKjiRjV42YCPgI-9/view?usp=sharing)[proggress pekan ke-1](https://drive.google.com/file/d/1dM9YQVM0rWvjRSdV4tzdohdInCj75oBO/view?usp=sharing)
